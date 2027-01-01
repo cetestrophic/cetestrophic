@@ -15,6 +15,7 @@ Daily reels starring **cet** (tuxedo) and **mimi** (sandy tabby) — 22M+ views 
 - Prompt systems for keeping the same character across scenes and outfits
 
 **🎮 Also**
+- Daily cat reels on [Instagram @cetestrophic](https://www.instagram.com/cetestrophic)
 - Chess and crypto streams on [Twitch](https://twitch.tv/cetestrophic)
 
 > cet & mimi run this account. mostly mimi.
